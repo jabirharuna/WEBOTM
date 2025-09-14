@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="student.html">Student Records</a></li>
+        <li><a href="Gallery.html">gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+<meta charset="UTF-8">
+<title>Gallery - Office Technology and Management</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f4f4f4;
+}
+.container {
+width: 90%;
+margin: 30px auto;
+}
+h2 {
+text-align: center;
+margin-bottom: 30px;
+color: #003366;
+}
+h3 {
+margin: 20px 0 10px;
+color: #0055aa;
+border-bottom: 2px solid #ddd;
+padding-bottom: 5px;
+}
+/*
+✅
+
+Slideshow */
+.slideshow-container {
+position: relative;
+max-width: 100%;
+margin: auto;
+overflow: hidden;
+border-radius: 8px;
+}
+.mySlides {
+display: none;
+}
+.mySlides img {
+width: 100%;
+
+height: 400px;
+object-fit: cover;
+}
+/* Next & previous buttons */
+.prev, .next {
+cursor: pointer;
+position: absolute;
+top: 50%;
+width: auto;
+padding: 16px;
+margin-top: -22px;
+color: white;
+font-weight: bold;
+font-size: 20px;
+transition: 0.6s ease;
+border-radius: 0 3px 3px 0;
+user-select: none;
+}
+.next {
+right: 0;
+border-radius: 3px 0 0 3px;
+}
+.prev:hover, .next:hover {
+background-color: rgba(0,0,0,0.8);
+}
+/* Gallery grid */
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+gap: 15px;
+margin-bottom: 40px;
+}
+.gallery img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 8px;
+transition: transform 0.3s;
+}
+.gallery img:hover {
+
+transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Department Gallery</h2>
+<!--
+
+✅
+
+Slideshow -->
+
+<div class="slideshow-container">
+<div class="mySlides"><img src="03.jpeg" alt="Slide 1"></div>
+<div class="mySlides"><img src="02.JPG" alt="Slide 2"></div>
+<div class="mySlides"><img src="07.JPG" alt="Slide 3"></div>
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<br>
+<!--
+
+✅
+
+Gallery Sections -->
+
+<h3>
+
+📸
+
+Students</h3>
+<div class="gallery">
+<img src="03.jpeg" alt="Student 1">
+<img src="02.JPG" alt="Student 2">
+</div>
+<h3>
+
+🎉
+
+Events</h3>
+<div class="gallery">
+<img src="06.JPG" alt="Event 1">
+<img src="07.JPG" alt="Event 2">
+</div>
+<h3>
+
+🏫
+
+Classrooms</h3>
+<div class="gallery">
+<img src="04.jpeg" alt="Classroom 1">
+<img src="09.jpeg" alt="Classroom 2">
+</div>
+<h3>
+
+⚙
+
+Workshops</h3>
+<div class="gallery">
+<img src="10.JPG" alt="Workshop 1">
+
+<img src="05.jpeg" alt="Workshop 2">
+</div>
+</div>
+<script>
+let slideIndex = 0;
+showSlides();
+function showSlides() {
+let i;
+let slides = document.getElementsByClassName("mySlides");
+for (i = 0; i < slides.length; i++) {
+slides[i].style.display = "none";
+}
+slideIndex++;
+if (slideIndex > slides.length) {slideIndex = 1}
+slides[slideIndex-1].style.display = "block";
+setTimeout(showSlides, 4000); // Change image every 4 seconds
+}
+function plusSlides(n) {
+slideIndex += n - 1;
+showSlides();
+}
+</script>
+<footer>
+    <p>&copy; 2025 Office Technology and Management Department. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

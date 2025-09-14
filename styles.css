@@ -1,0 +1,122 @@
+/* General Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+/* Body with background image */
+body {
+background: url("OTM19.JPG") no-repeat center center fixed;
+background-size: cover;
+color: #fff;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+/* Header */
+header {
+background: rgba(0, 51, 102, 0.8); /* navy blue transparent */
+padding: 15px;
+text-align: center;
+}
+header .logo {
+width: 80px;
+height: auto;
+display: block;
+margin: 0 auto 10px;
+}
+header h1 {
+font-size: 26px;
+margin-bottom: 10px;
+color: #fff;
+}
+/* Navigation Bar */
+nav ul {
+list-style: none;
+
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+}
+nav ul li {
+margin: 0 15px;
+position: relative;
+}
+nav ul li a {
+text-decoration: none;
+color: #fff;
+font-weight: bold;
+transition: 0.3s;
+}
+nav ul li a:hover {
+color: #ffcc00; /* gold hover */
+}
+/* Dropdown (if you want in future) */
+nav ul li ul {
+display: none;
+position: absolute;
+top: 30px;
+left: 0;
+background: #003366;
+padding: 10px;
+border-radius: 5px;
+}
+nav ul li:hover ul {
+display: block;
+}
+/* Main Content */
+main {
+flex: 1;
+padding: 40px;
+background: rgba(0, 0, 0, 0.5); /* transparent black */
+
+margin: 20px;
+border-radius: 10px;
+}
+h2 {
+color: #ffcc00;
+margin-bottom: 20px;
+}
+/* Form Styling */
+form {
+background: rgba(255, 255, 255, 0.9);
+color: #000;
+padding: 20px;
+border-radius: 10px;
+max-width: 500px;
+margin: auto;
+}
+form label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+}
+form input, form select, form textarea {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+form button {
+margin-top: 15px;
+padding: 10px 20px;
+background: #003366;
+color: #fff;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+
+}
+form button:hover {
+background: #ffcc00;
+color: #003366;
+}
+/* Footer */
+footer {
+background: #003366;
+text-align: center;
+padding: 15px;
+color: #fff;
+}

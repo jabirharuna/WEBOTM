@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        
+        <li><a href="Gallary2.html">Gallery and student List</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - HND OTM 2023</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f5f5f5;
+}
+h1, h2 {
+text-align: center;
+color: #004080;
+margin-top: 20px;
+}
+/* ===== Slideshow ===== */
+.slideshow-container {
+position: relative;
+max-width: 1000px;
+margin: 20px auto;
+overflow: hidden;
+border-radius: 8px;
+}
+.mySlides {
+display: none;
+}
+.mySlides img {
+width: 100%;
+height: 400px;
+object-fit: cover;
+border-radius: 8px;
+}
+.prev, .next {
+cursor: pointer;
+position: absolute;
+top: 50%;
+width: auto;
+padding: 16px;
+margin-top: -22px;
+color: white;
+
+font-weight: bold;
+font-size: 18px;
+transition: 0.6s;
+border-radius: 0 3px 3px 0;
+user-select: none;
+}
+.next {
+right: 0;
+border-radius: 3px 0 0 3px;
+}
+.prev:hover, .next:hover {
+background-color: rgba(0,0,0,0.8);
+}
+/* ===== Class List Table ===== */
+table {
+width: 80%;
+margin: 30px auto;
+border-collapse: collapse;
+background: #fff;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+table, th, td {
+border: 1px solid #ddd;
+}
+th, td {
+padding: 12px;
+text-align: center;
+}
+th {
+background: #004080;
+color: #fff;
+}
+td a {
+color: #004080;
+text-decoration: none;
+font-weight: bold;
+cursor: pointer;
+}
+td a:hover {
+color: #ff6600;
+}
+
+/* ===== Modal Box ===== */
+.modal {
+display: none;
+position: fixed;
+z-index: 1000;
+left: 0; top: 0;
+width: 100%; height: 100%;
+background: rgba(0,0,0,0.6);
+justify-content: center;
+align-items: center;
+}
+.modal-content {
+background: #fff;
+padding: 20px;
+border-radius: 8px;
+max-width: 500px;
+text-align: center;
+position: relative;
+}
+.modal-content img {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+margin-bottom: 15px;
+}
+.close {
+position: absolute;
+top: 10px; right: 15px;
+font-size: 20px;
+cursor: pointer;
+color: red;
+}
+/* Footer */
+footer {
+background: #003366;
+text-align: center;
+padding: 15px;
+color: #fff;
+}
+</style>
+</head>
+<body>
+<h1>Gallery Page</h1>
+<!-- ===== Slideshow ===== -->
+<div class="slideshow-container">
+
+<div class="mySlides">
+<img src="OTM11.JPG" alt="Slide 1">
+</div>
+<div class="mySlides">
+<img src="OTM2.JPG" alt="Slide 2">
+</div>
+<div class="mySlides">
+<img src="OTM3.JPG" alt="Slide 3">
+</div>
+<div class="mySlides">
+<img src="OTM4.JPG" alt="Slide 4">
+</div>
+<div class="mySlides">
+    <img src="OTM9.JPG" alt="Slide 4">
+    </div>
+    <div class="mySlides">
+        <img src="OTM21.JPG" alt="Slide 4">
+        </div>
+        <div class="mySlides">
+            <img src="OTM16.JPG" alt="Slide 4">
+            </div>
+            <div class="mySlides">
+                <img src="OTM1.JPG" alt="Slide 4">
+                </div>
+                <div class="mySlides">
+                    <img src="OTM5.JPG" alt="Slide 4">
+                    </div>
+                    <div class="mySlides">
+                        <img src="OTM6.JPG" alt="Slide 4">
+                        </div>
+                        <div class="mySlides">
+                            <img src="OTM14.JPG" alt="Slide 4">
+                            </div>
+        </div>
+    </div>
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<!-- ===== New HND OTM 2023 Class List ===== -->
+<h2>HND OTM CLASS OF 2023 CLASS LIST</h2>
+<table>
+<tr>
+<th>Student Name</th>
+<th>Registration Number</th>
+</tr>
+<tr>
+    <td><a onclick="showStudent('JABIR HARUNA BELLO', 'HND/OTM/23/0019', '2025',
+    'NO 554 Bachirawa Layin mai gari ungogo LGA, Kano', '08104088981', 'Jabirharuna201@gmail.com', 'jb.JPG')">JABIR HARUNA BELLO</
+    a></td>
+    <td>HND/OTM/23/0019</td>
+    </tr>
+   <tr>
+    <td><a onclick="showStudent('BILKISU ABDULLAHI IBRAHIM', 'HND/OTM/23/0021', '2025',
+    ' court road Tarauni, Kano', '08123456789', 'bilkisuabdullahiibrahim@gmail.com', 'OTM5.JPG')">BILKISU ABDULLAHI IBRAHIM</
+    a></td>
+    <td>HND/OTM/23/0021</td>
+    </tr>
+    <tr>
+    <td><a onclick="showStudent('ABUBAKAR SALE HARIS', 'HND/OTM/23/0027', '2025',
+    'Tudun malik zoo road , Kano', '08162195709', 'Abubakarsale@gmail.com', 'ABK.JPG')">ABUBAKAR SALE HARIS</
+    a></td>
+    <td>HND/OTM/23/0027</td>
+    </tr>
+<tr>
+<td><a onclick="showStudent('AISHA ABUBAKAR DANJANI', 'HND/OTM/23/0021', '2025',
+'Sabuwar gandu, Kano', '07067477461', 'Aishaabubkardanjani@gmail.com', 'otm12.JPG')">AISHA ABUBAKAR DANJANI</
+a></td>
+<td>HND/OTM/23/0022</td>
+</tr>
+<tr>
+    <td><a onclick="showStudent('ISMAIL SHUAIBU ABDULLAHI', 'HND/OTM/23/0028', '2025',
+    'Salanta sabon gida gwale, Kano', '08026379835', 'Ismailsuaibuabdullahi@gmail.com', 'ism.JPG')">ISMAIL SHUAIBU ABDULLAHI</
+    a></td>
+    <td>HND/OTM/23/0028</td>
+    </tr>
+    <tr>
+        <td><a onclick="showStudent('IMAMU BUKARI RABIU ', 'HND/OTM/23/0030', '2025',
+        'Gaida gidan dubu kumbotso LGA, Kano', '09078982265', 'Imamubukarirabiu@gmail.com', 'imanu.JPG')">IMAMU BUKARI RABIU</
+        a></td>
+        <td>HND/OTM/23/0030</td>
+        </tr>
+        <tr>
+            <td><a onclick="showStudent('HUSAIN ADAM ', 'HND/OTM/23/0031', '2025',
+            'Sheka sabuwar mandawari, Kano', '08167458741', 'Basheerabdulayuba@gmail.com', 'husain.JPG')">HUSAIN ADAM</
+            a></td>
+            <td>HND/OTM/23/0031</td>
+            </tr>
+            <tr>
+                <td><a onclick="showStudent('BASHIR ABDULLAHI AYUBA ', 'HND/OTM/23/0020', '2025',
+                'Dakata bus stop nassarawa, Kano', '07067477461', 'Basheerabdulayuba@gmail.com', 'ayb.JPG')">BASHIR ABDULLAHI AYUBA</
+                a></td>
+                <td>HND/OTM/23/0020</td>
+                </tr>
+</table>
+<!-- ===== Modal for Student Info ===== -->
+<div id="studentModal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">&times;</span>
+
+<img id="studentImage" src="" alt="09.jpeg">
+<h2 id="studentName"></h2>
+<p><b>Reg No:</b> <span id="studentReg"></span></p>
+<p><b>Year of Graduation:</b> <span id="studentGrad"></span></p>
+<p><b>Address:</b> <span id="studentAddress"></span></p>
+<p><b>Phone:</b> <span id="studentPhone"></span></p>
+<p><b>Email:</b> <span id="studentEmail"></span></p>
+</div>
+</div>
+<script>
+    /* ===== Slideshow Script with Auto-Play ===== */
+    let slideIndex = 0;
+    showSlides();
+    function showSlides() {
+    let i;
+    let slides = document.getElementsByClassName("mySlides");
+    for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1}
+    slides[slideIndex-1].style.display = "block";
+    setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+    /* ===== Student Modal Script ===== */
+    function showStudent(name, regNo, gradYear, address, phone, email, image) {
+    document.getElementById("studentName").innerText = name;
+    document.getElementById("studentReg").innerText = regNo;
+    document.getElementById("studentGrad").innerText = gradYear;
+    document.getElementById("studentAddress").innerText = address;
+    document.getElementById("studentPhone").innerText = phone;
+    document.getElementById("studentEmail").innerText = email;
+    document.getElementById("studentImage").src = image;
+    document.getElementById("studentModal").style.display = "flex";
+    }
+    function closeModal() {
+    document.getElementById("studentModal").style.display = "none";
+    }
+    </script>
+    <footer>
+        <p>&copy; 2025 Office Technology and Management Department. All Rights Reserved.</p>
+        </footer>
+        
+</body>
+</html>
